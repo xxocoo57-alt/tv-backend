@@ -8,6 +8,7 @@ if (!process.env.DATABASE_URL)
 const sql = neon(process.env.DATABASE_URL);
 const app = express();
 const PORT = Number(process.env.PORT || 3001);
+
 app.use(cors({ origin: process.env.FRONTEND_URL || true }));
 app.use(express.json());
 
